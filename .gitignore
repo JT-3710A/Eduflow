@@ -1,0 +1,40 @@
+﻿# Environment variables
+.env
+frontend/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+
+# FAISS Index (any location)
+**/faiss_index/*.faiss
+**/faiss_index/*.pkl
+
+# User data
+**/data/documents/*
+**/progress_data.json
+**/progress.json
+
+# Notebooks (test data folders)
+notebooks/*/
+notebooks/notebooks.json
+
+# Logs and test outputs
+backend/server_log.txt
+backend/test_output.txt
+backend/logs/*.txt
+
+# Node modules
+frontend/node_modules/
+frontend/build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
